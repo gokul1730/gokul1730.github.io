@@ -390,18 +390,39 @@ footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:10
       <div class="projects">
 
         <article class="project spot tilt reveal">
-          <span class="tag mono">DATABASE · MySQL</span>
-          <h3>Banking Transaction Database</h3>
-          <p>A relational database modeling core banking: customers, branches, accounts and transactions, built around data integrity and auditability.</p>
+          <span class="tag mono">DATA ANALYTICS · POWER BI</span>
+          <h3>HR Workforce &amp; Salary Analytics</h3>
+          <p>An interactive Power BI report exploring workforce distribution, hiring trends, salary patterns, and employee ratings in a training dataset.</p>
           <ul>
-            <li><b>7 normalized tables</b> with foreign keys and CHECK constraints, plus 5 indexes on frequent queries.</li>
-            <li><b>Atomic fund transfers</b> through a stored procedure with row-level locking, so a transfer fully completes or fully rolls back.</li>
-            <li><b>Automatic audit trail</b> via 2 triggers that log every balance and status change.</li>
-            <li><b>Append-only ledger</b> with double-entry transfer rows, and <code>DECIMAL</code> for exact money values.</li>
-            <li><b>Analytics:</b> 2 reporting views and 4 queries using <code>SUM() OVER</code>, <code>RANK()</code>, <code>LAG()</code> and conditional aggregation.</li>
+            <li><b>Cleaned 200 employee records</b> in Power Query, removing a duplicate and handling missing salaries and invalid ages.</li>
+            <li><b>Built three report pages</b> for workforce overview, salary and experience, and department-level comparisons.</li>
+            <li><b>Investigated a salary outlier:</b> one &#8377;52 lakh salary raises the average by about 37%; the median better reflects typical pay.</li>
           </ul>
-          <div class="term"><span class="c">-- test a transfer</span><br><span class="k">CALL</span> sp_transfer_funds(<span class="n">1</span>, <span class="n">2</span>, <span class="n">500.00</span>, <span class="s">'Test transfer'</span>);<span class="cur"></span></div>
-          <div class="links"><a class="solid" href="https://github.com/gokul1730/banking-transaction-database" target="_blank" rel="noopener">View code on GitHub ↗</a></div>
+          <div class="chips" style="margin-bottom:20px">
+            <span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Data Cleaning</span><span class="chip">Data Visualization</span>
+          </div>
+          <div class="links">
+            <a class="solid" href="https://github.com/gokul1730/HR-Workforce-Salary-Analytics" target="_blank" rel="noopener">View project on GitHub &#8599;</a>
+            <a href="https://raw.githubusercontent.com/gokul1730/HR-Workforce-Salary-Analytics/main/HR%20Workforce%20%26%20Salary%20Analytics.pbix" target="_blank" rel="noopener">Download Power BI report &#8599;</a>
+          </div>
+        </article>
+
+        <article class="project spot tilt reveal">
+          <span class="tag mono">RESTAURANT ANALYTICS · POWER BI</span>
+          <h3>Restaurant Performance Intelligence</h3>
+          <p>An interactive Power BI report analyzing restaurant sales, profitability, menu performance and operations across 1,490 orders.</p>
+          <ul>
+            <li><b>Executive overview:</b> tracked net revenue of &#8377;46.38 lakh, contribution profit of &#8377;91,005 and a 19.62% contribution margin.</li>
+            <li><b>Profitability analysis:</b> compared ordering channels and food categories, and built a waterfall view across revenue, discounts, refunds and variable costs.</li>
+            <li><b>Menu and operations:</b> identified top and lowest-margin menu items, delivery efficiency, ratings and order-status distribution.</li>
+          </ul>
+          <div class="chips" style="margin-bottom:20px">
+            <span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Profitability</span><span class="chip">Restaurant Analytics</span>
+          </div>
+          <div class="links">
+            <a class="solid" href="https://github.com/gokul1730/Restaurant-Performance-Intelligence" target="_blank" rel="noopener">View project on GitHub &#8599;</a>
+            <a href="https://raw.githubusercontent.com/gokul1730/Restaurant-Performance-Intelligence/main/Restaurant%20Performance%20Intelligence.pbix" target="_blank" rel="noopener">Download Power BI report &#8599;</a>
+          </div>
         </article>
 
         <article class="project spot tilt reveal">
@@ -424,47 +445,24 @@ footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:10
         </article>
 
         <article class="project spot tilt reveal">
-          <span class="tag mono">DATA ANALYTICS · POWER BI</span>
-          <h3>HR Workforce &amp; Salary Analytics</h3>
-          <p>An interactive Power BI report exploring workforce distribution, hiring trends, salary patterns, and employee ratings in a training dataset.</p>
+          <span class="tag mono">DATABASE · MySQL</span>
+          <h3>Banking Transaction Database</h3>
+          <p>A relational database modeling core banking: customers, branches, accounts and transactions, built around data integrity and auditability.</p>
           <ul>
-            <li><b>Cleaned 200 employee records</b> in Power Query, removing a duplicate and handling missing salaries and invalid ages.</li>
-            <li><b>Built three report pages</b> for workforce overview, salary and experience, and department-level comparisons.</li>
-            <li><b>Investigated a salary outlier:</b> one &#8377;52 lakh salary raises the average by about 37%; the median better reflects typical pay.</li>
+            <li><b>7 normalized tables</b> with foreign keys and CHECK constraints, plus 5 indexes on frequent queries.</li>
+            <li><b>Atomic fund transfers</b> through a stored procedure with row-level locking, so a transfer fully completes or fully rolls back.</li>
+            <li><b>Automatic audit trail</b> via 2 triggers that log every balance and status change.</li>
+            <li><b>Append-only ledger</b> with double-entry transfer rows, and <code>DECIMAL</code> for exact money values.</li>
+            <li><b>Analytics:</b> 2 reporting views and 4 queries using <code>SUM() OVER</code>, <code>RANK()</code>, <code>LAG()</code> and conditional aggregation.</li>
           </ul>
-          <div class="chips" style="margin-bottom:20px">
-            <span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Data Cleaning</span><span class="chip">Data Visualization</span>
-          </div>
-          <div class="links">
-            <a class="solid" href="https://github.com/gokul1730/HR-Workforce-Salary-Analytics" target="_blank" rel="noopener">View project on GitHub &#8599;</a>
-            <a href="https://raw.githubusercontent.com/gokul1730/HR-Workforce-Salary-Analytics/main/HR%20Workforce%20%26%20Salary%20Analytics.pbix" target="_blank" rel="noopener">Download Power BI report &#8599;</a>
-          </div>
+          <div class="term"><span class="c">-- test a transfer</span><br><span class="k">CALL</span> sp_transfer_funds(<span class="n">1</span>, <span class="n">2</span>, <span class="n">500.00</span>, <span class="s">'Test transfer'</span>);<span class="cur"></span></div>
+          <div class="links"><a class="solid" href="https://github.com/gokul1730/banking-transaction-database" target="_blank" rel="noopener">View code on GitHub ↗</a></div>
         </article>
-
-
-                <article class="project spot tilt reveal">
-          <span class="tag mono">RESTAURANT ANALYTICS · POWER BI</span>
-          <h3>Restaurant Performance Intelligence</h3>
-          <p>An interactive Power BI report analyzing restaurant sales, profitability, menu performance and operations across 1,490 orders.</p>
-          <ul>
-            <li><b>Executive overview:</b> tracked net revenue of &#8377;46.38 lakh, contribution profit of &#8377;91,005 and a 19.62% contribution margin.</li>
-            <li><b>Profitability analysis:</b> compared ordering channels and food categories, and built a waterfall view across revenue, discounts, refunds and variable costs.</li>
-            <li><b>Menu and operations:</b> identified top and lowest-margin menu items, delivery efficiency, ratings and order-status distribution.</li>
-          </ul>
-          <div class="chips" style="margin-bottom:20px">
-            <span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Profitability</span><span class="chip">Restaurant Analytics</span>
-          </div>
-          <div class="links">
-            <a class="solid" href="https://github.com/gokul1730/Restaurant-Performance-Intelligence" target="_blank" rel="noopener">View project on GitHub &#8599;</a>
-            <a href="https://raw.githubusercontent.com/gokul1730/Restaurant-Performance-Intelligence/main/Restaurant%20Performance%20Intelligence.pbix" target="_blank" rel="noopener">Download Power BI report &#8599;</a>
-          </div>
-        </article>
-
       </div>
     </div>
   </section>
 
-  <section id="certifications">
+<section id="certifications">
     <div class="wrap">
       <div class="reveal">
         <div class="kicker mono">Certifications</div>
